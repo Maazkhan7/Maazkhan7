@@ -30,11 +30,12 @@ Browse them in my [repositories](https://github.com/Maazkhan7?tab=repositories).
 
 | Lab | What it shows |
 |---|---|
-| [GRE over IPsec with OSPF](https://github.com/Maazkhan7/GRE-over-IPsec-VPN-with-OSPF-and-Tunnel-Protection) | An encrypted tunnel that also carries a routing protocol |
-| [MPLS LDP over OSPF](https://github.com/Maazkhan7/MPLS-LDP-Label-Switching-over-OSPF) | Label switching across a service provider core |
-| [BGP path selection with AS-PATH](https://github.com/Maazkhan7/BGP-Path-Selection-using-AS-PATH-Prepending-Route-Maps) | Steering traffic with prepending and route maps |
-| [PVST load sharing](https://github.com/Maazkhan7/PVST-A-Different-Root-Bridge-for-Every-Group-of-VLANs) | A different root bridge for each group of VLANs |
-| [Secure multi-branch VoIP](https://github.com/Maazkhan7/Secure-Multi-Branch-VoIP-over-Site-to-Site-IPsec-VPN-with-OSPF-DHCP) | Phone calls between branches through an IPsec VPN |
+| [BGP across several autonomous systems](https://github.com/Maazkhan7/BGP-Multi-AS-Enterprise-Network) | eBGP peering, neighbor checks and routing between companies |
+| [Multi-area OSPF enterprise network](https://github.com/Maazkhan7/Cisco-Lab-OSPF-Multi-Area-Enterprise-Network) | Three OSPF areas, eight VLANs and central DHCP |
+| [GRE over IPsec VPN with OSPF](https://github.com/Maazkhan7/GRE-over-IPsec-VPN-with-OSPF-and-Tunnel-Protection) | AES-256 encrypted tunnel on Cisco IOS XE, proven with SA counters |
+| [Secure multi-branch VoIP](https://github.com/Maazkhan7/Secure-Multi-Branch-VoIP-over-Site-to-Site-IPsec-VPN-with-OSPF-DHCP) | Phone calls between two branches through an IPsec VPN |
+| [HSRP gateway redundancy](https://github.com/Maazkhan7/HSRP-Multi-VLAN-Gateway-Redundancy-Lab) | Gateway failover for five VLANs |
+| [DHCP snooping against rogue servers](https://github.com/Maazkhan7/DHCP-Snooping-Blocking-Rogue-DHCP-Servers) | A real attack in the lab, then the fix |
 
 ## Experience
 
