@@ -24,7 +24,10 @@ I keep enterprise networks running, and I learn by building them. I have worked 
 
 Every lab has its own repository with the topology, configuration and verification screenshots.
 
-Browse them in my [repositories](https://github.com/Maazkhan7?tab=repositories).
+| Track | What is inside |
+|---|---|
+| [**CCNA labs**](https://github.com/Maazkhan7/CCNA-Labs) | Routing, switching, NAT, security, VoIP and enterprise designs |
+| [**CCNP ENCOR and ENARSI labs**](https://github.com/Maazkhan7/CCNP-ENCOR-ENARSI-Labs) | OSPF, EIGRP, BGP, STP, EtherChannel, VPN and MPLS |
 
 ## Featured labs
 
