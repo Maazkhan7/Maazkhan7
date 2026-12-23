@@ -28,6 +28,7 @@ Every lab has its own repository with the topology, configuration and verificati
 |---|---|
 | [**CCNA labs**](https://github.com/Maazkhan7/CCNA-Labs) | Routing, switching, NAT, security, VoIP and enterprise designs |
 | [**CCNP ENCOR and ENARSI labs**](https://github.com/Maazkhan7/CCNP-ENCOR-ENARSI-Labs) | OSPF, EIGRP, BGP, STP, EtherChannel, VPN and MPLS |
+| [**Network automation labs**](https://github.com/Maazkhan7/Network-Automation-Labs) | Configuring Cisco devices with Python |
 
 ## Featured labs
 
